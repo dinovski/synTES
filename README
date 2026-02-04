@@ -1,0 +1,12 @@
+DIR=~/Dropbox/WI/AD_PD/CURRENT_FILES/ALL_COHORTS/dina_scripts/
+
+scp -r ${DIR}/*.sh .
+scp -r ${DIR}/*.R .
+
+mkdir -p joint_calling
+scp -r ${DIR}/joint_calling/*.sh joint_calling/
+scp -r ${DIR}/joint_calling/*.R joint_calling/
+
+mkdir -p PDseq
+scp -r ${DIR}/PDseq/*.sh PDseq/
+scp -r ${DIR}/PDseq/*downsampling* PDseq/
